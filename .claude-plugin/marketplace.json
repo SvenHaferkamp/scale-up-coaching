@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "scale-up-coaching",
+  "description": "Deutsche Skills für Führungsteams im Scale-up: OKRs entwickeln, schärfen und prüfen",
+  "owner": {
+    "name": "Sven Haferkamp"
+  },
+  "plugins": [
+    {
+      "name": "okr-sparringspartner",
+      "description": "Führt Teams von der Zielidee zum klaren OKR: Objective mit klarem Zielzustand, Key Results statt Aktivitäten, Maßnahmen darunter. Prüft vorhandene OKR-Sets mit Ebenen-Sortierung.",
+      "source": "./plugins/okr-sparringspartner",
+      "category": "productivity"
+    }
+  ]
+}
