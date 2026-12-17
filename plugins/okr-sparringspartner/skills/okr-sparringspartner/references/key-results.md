@@ -61,6 +61,20 @@ Die Aktivität verschwindet nicht. Sie wird Maßnahme unter dem neuen Key Result
 Vorsicht bei **Vanity-Metriken**: Reichweite, Follower, Seitenaufrufe ohne
 Conversion. Sie sehen gut aus, sagen aber wenig über den Zielzustand.
 
+## Bewertung am Start festlegen
+
+Wie ein Key Result am Ende bewertet wird, steht **vor** dem Quartal fest, nicht im
+Review. Sonst wird die Skala dem Ergebnis angepasst.
+
+| Art | Was am Start feststeht |
+|---|---|
+| **Zahl von A auf B** | Ist, Soll und Quelle. Der Score ergibt sich als Anteil des Wegs von A nach B. |
+| **Meilenstein** (selten) | Teilstufen mit Beschreibung, zum Beispiel 0,3 Vorbereitung läuft, 0,5 Hälfte erledigt, 0,7 fast fertig, 1,0 erreicht |
+| **Binär** (sehr selten) | wird als committed geführt, zählt nur bei 1,0 |
+
+Dazu die **Ambition ausgesprochen**: Soll der Wert zugesagt sein (committed) oder ein
+Stretch (aspirational, 0,6 bis 0,7 ist gut)? Und wie sicher ist das Team in Prozent?
+
 ## Wirkung, Treiber, Gegengewicht
 
 Ein gutes Set unter einem Objective hat meistens diese Mischung:

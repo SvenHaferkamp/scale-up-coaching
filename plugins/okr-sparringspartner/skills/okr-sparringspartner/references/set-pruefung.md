@@ -50,6 +50,10 @@ Nur die Zeilen, die nach Schritt 1 wirklich Key Results sind, durch die Kriterie
 | 6 | Hat jedes Objective und jedes Key Result einen Owner? |
 | 7 | Passt das Ganze in die Zeit neben dem Tagesgeschäft? |
 | 8 | Merkt das Team zur Quartalsmitte, dass es nachsteuern muss? |
+| 9 | Sind Abhängigkeiten von anderen Bereichen benannt und dort bekannt? |
+| 10 | Ist die Ambition ausgesprochen (committed oder Stretch, Confidence in Prozent)? |
+| 11 | Steht die Bewertung vorab fest (Skala, bei Meilensteinen die Teilstufen)? |
+| 12 | Hat jede Maßnahme eine Wirkhypothese, und sind unausgesprochene Annahmen aufgeschrieben? |
 
 ## Ausgabe
 

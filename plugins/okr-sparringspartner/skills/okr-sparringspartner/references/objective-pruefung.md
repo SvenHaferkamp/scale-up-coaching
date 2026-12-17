@@ -64,6 +64,9 @@ Rohstoff für die Key Results (`key-results.md`).
    - Warum ist das gerade in diesem Quartal dran?
    - Und wenn das erreicht ist: Was hat es dem Kunden, dem Team oder dem Unternehmen gebracht?
 4. Bitte um eine neue Fassung in eigenen Worten.
+5. Bleiben die Antworten vage („besser“, „effizienter“, „wir“): in den
+   **Szenen-Grill** wechseln (`szenen-grill.md`). Dort gibt es auch das
+   Vorher-Nachher-Paar und das Pre-Mortem.
 
 **Runde 2: schärfen**
 1. Neue Fassung erneut durch die Tests, nur Veränderungen kommentieren.

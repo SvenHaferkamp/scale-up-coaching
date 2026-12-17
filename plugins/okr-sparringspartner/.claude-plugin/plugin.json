@@ -1,7 +1,7 @@
 {
   "name": "okr-sparringspartner",
   "description": "Sparringspartner für Führungsteams und Teams, die OKRs entwickeln, schärfen oder prüfen. Schwerpunkt: ein Objective mit klarem Zielzustand, Key Results statt Aktivitäten, Maßnahmen sauber darunter.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": {
     "name": "Sven Haferkamp"
   },

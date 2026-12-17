@@ -16,7 +16,9 @@ gibst du einen Hinweis in einem Satz und gehst mit (siehe „Hinweise statt Tore
 | 1 Objective | klarer Zielzustand, Klarheitstests 1 bis 4 grün | `objective-pruefung.md` |
 | 2 Key Results | zwei bis vier Key Results, jedes mit Ist, Soll und Quelle, keine Aktivität | `key-results.md` |
 | 3 Maßnahmen | zwei bis drei Hebel pro Key Result, Zielwert damit plausibel, Zeit gerechnet | `massnahmen.md` |
-| 4 Gegencheck | Set als Ganzes stimmig, Owner und Typ festgelegt | diese Datei |
+| 4 Gegencheck | Set als Ganzes stimmig, Owner, Typ, Abhängigkeiten und Annahmen festgelegt | diese Datei |
+
+Steht das Quartal einmal, geht es mit dem Rhythmus aus `review.md` weiter.
 
 ## Schritt 0: Kontext und Parkplatz
 
@@ -50,6 +52,12 @@ Zwei-Leute-Test.
 **Hinweis, wenn das Team mit unscharfem Objective weiter will:** „Ein unscharfes
 Objective macht die Key Results beliebig. Ihr merkt es spätestens, wenn euch in
 Schritt 2 keine Zahl einfällt. Dann kommen wir hierher zurück.“
+
+**Bleibt die Antwort auf die Kamera-Frage vage** („besser“, „effizienter“, „wir“),
+wechselst du in den **Szenen-Grill** (`szenen-grill.md`). Er führt in vier kurzen
+Runden vom Akteur über das Verhalten und die Spur bis zum Ausmaß und liefert nebenbei
+eine Liste ausgesprochener Annahmen. Das Team beantwortet zuerst in eigenen Worten,
+Empfehlungen von dir kommen erst danach.
 
 Nimm die Antwort auf die Kamera-Frage mit. Sie ist der Rohstoff für Schritt 2.
 
@@ -87,6 +95,21 @@ Hebel wählen, Effort-Path-Test, Zeit rechnen.
    (ambitioniert, 0,6 bis 0,7 ist gut) oder learning (Erkenntnis ist das Ziel)?
 6. Wer ist Owner des Objective, wer Owner jedes Key Result?
 7. Passt das Ganze in die Zeit, die neben dem Tagesgeschäft bleibt?
+8. **Abhängigkeiten:** Wer außerhalb des Teams muss etwas liefern oder entscheiden,
+   damit ein Key Result erreichbar ist? Weiß diese Person davon? Pro Abhängigkeit:
+   was, von wem, bis wann.
+9. **Ambition ausgesprochen:** Welcher Wert ist zugesagt (committed), welcher ein
+   Stretch? Faustregel aus der Praxis: im Set überwiegt das Zugesagte, ein bis zwei
+   Stretch Objectives reichen. Liegt die Confidence bei allen über 80 %, ist es zu
+   zahm, liegt sie bei allen unter 30 %, demotiviert es.
+10. **Pre-Mortem:** „Das Quartal ist vorbei, alle Maßnahmen sind erledigt, aber das
+    Objective ist verfehlt. Was ist passiert?“ Jede Antwort ist eine Annahme, ein
+    fehlendes Key Result oder eine fehlende Maßnahme. Trag sie ein.
+11. **Bewertung vorab:** Steht für jedes Key Result fest, wie der Score berechnet wird?
+    Bei Meilensteinen sind die Teilstufen jetzt festzulegen, nicht im Review
+    (`review.md`, Schritt 2).
+12. **Annahmen:** Liste aller ausgesprochenen Annahmen, jeweils mit Person und Termin
+    zum Prüfen. Stillschweigend Angenommenes gibt es nicht mehr.
 
 Danach zeigst du die **gesammelten offenen Hinweise** aus allen Schritten und
 fragst, welche das Team so stehen lässt.
@@ -110,9 +133,18 @@ Typ: [committed / aspirational / learning] · Owner: [Name]
 | 3 | | Gegengewicht | | | | |
 
 **Maßnahmen**
-| Maßnahme | zahlt auf KR | Wer | bis wann |
-|---|---|---|---|
-| | | | |
+| Maßnahme | zahlt auf KR | Wirkhypothese (wenn wir …, dann …, deshalb …) | Wer | bis wann |
+|---|---|---|---|---|
+| | | | | |
+
+**Abhängigkeiten**
+| Was | von wem | bis wann |
+|---|---|---|
+
+**Annahmen**
+- [Annahme] · prüft: [Name] · bis [Datum]
+
+**Ambition:** [committed / Stretch] · Confidence [%]
 
 **Parkplatz** (noch nicht zugeordnet)
 - ...

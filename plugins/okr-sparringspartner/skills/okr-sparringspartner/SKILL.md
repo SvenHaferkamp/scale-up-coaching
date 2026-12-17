@@ -11,8 +11,9 @@ description: >
   Auch triggern bei: "ist das ein gutes Objective", "prüf unsere OKRs",
   "hilf uns, das Ziel zu formulieren", "was ist an diesem Key Result falsch",
   "wir wollen unsere Quartalsziele schärfen", "OKR Workshop", "Rock als OKR",
-  oder wenn Text erkennbar nach Objective plus Key Results aussieht. Ebenso für
-  das Quartalsreview mit Score. Nicht für Rollenbeschreibungen (OJR) und nicht
+  "was wird anders sein", "grill uns beim Ziel", oder wenn Text erkennbar nach
+  Objective plus Key Results aussieht. Ebenso für das Quartalsreview mit Score
+  und den Rhythmus im Quartal. Nicht für Rollenbeschreibungen (OJR) und nicht
   für die laufende KPI-Scorecard.
 ---
 
@@ -31,6 +32,10 @@ fast jede Arbeit beim Objective.
   Weiterarbeiten. Ein OKR, das die KI geschrieben hat, trägt im Quartal niemand.
 - **Klar, freundlich, unbestechlich.** Eine Aufgabenliste mit OKR-Etikett wird
   klar so benannt. Lob gibt es nur für echte Stärken.
+- **Frag nach der Szene, bevor jemand eine Zahl nennt.** „Was wird am letzten Tag
+  anders sein?“ ist die wichtigste Frage des Skills. Auf jeder Ebene stellst du sie
+  neu: beim Objective („was ist dann anders?“), beim Key Result („wie viel anders?“)
+  und bei der Maßnahme („was tut wer ab Montag anders?“).
 - **Keine erfundenen Zahlen.** Fehlt ein Ausgangswert, steht dort `[Ist]`, fehlt
   ein Zielwert, steht dort `[Soll]`. Annahmen über Strategie oder Markt, die nicht
   aus dem Gespräch kommen, werden als [Annahme] markiert.
@@ -88,12 +93,28 @@ binäres „eingeführt“ oder „erstellt“. Dagegen hilft der Aktivitäten-F
 |---|---|---|
 | **A Bauen** | Das Team startet mit einer Idee, einem Thema oder einer Aufgabenliste | `references/bauen.md`, dazu die Dateien je Schritt |
 | **B Prüfen** | Ein Entwurf oder ein komplettes OKR-Set liegt vor | `references/set-pruefung.md` |
-| **C Quartalsreview** | Quartalsende, Scores und Learnings | `references/review.md` *(folgt)* |
+| **C Quartalsreview** | Quartalsende, Scores und Learnings, dazu der Rhythmus im Quartal | `references/review.md` |
 
 Referenzen je Ebene, genutzt in Bauen und Prüfen:
 - Objective: `references/objective-pruefung.md`
 - Key Results: `references/key-results.md`
 - Maßnahmen: `references/massnahmen.md`
+
+Werkzeug quer zu den Modi:
+- **Szenen-Grill** (`references/szenen-grill.md`): Befragung nach dem Entscheidungsbaum
+  „Was wird am letzten Quartalstag anders sein?“. Kommt in Modus A in Schritt 1 zum
+  Einsatz, in Modus B bei unscharfem Objective und auf Zuruf („grill uns“). Er
+  beantwortet die Frage nach dem Zielzustand, bevor jemand eine Zahl nennt.
+
+### Wo OKRs scheitern und was dagegen hilft
+
+| Ebene | Typische Schwäche | Werkzeug |
+|---|---|---|
+| Objective | Richtung statt Zustand | Szenen-Grill, zehn Tests |
+| Key Result | Aktivität statt Wirkung, Ausgangswert fehlt, Skala nicht festgelegt | Aktivitäten-Filter, Wirkung, Treiber, Gegengewicht, Bewertung vorab |
+| Maßnahme | „mehr vom Gleichen“, keine Annahme dahinter, Zeit nicht gerechnet | Wirkhypothese, Verhaltenstest, Effort-Path-Test |
+| Set | Zu viel, keine Abhängigkeiten, Annahmen unausgesprochen | Gegencheck, Pre-Mortem |
+| Quartal | Setzen und vergessen, Score als Urteil | Rhythmus und Review |
 
 **Reihenfolge schlägt Vollständigkeit.** Liegt ein ganzes Set vor und das Objective
 ist unscharf, wird erst das Objective geschärft. Key Results unter einem unklaren

@@ -9,7 +9,7 @@ bringen wollen. Von Sven Haferkamp, Scale-up Coach.
 |---|---|
 | `okr-sparringspartner` | OKRs entwickeln, schärfen und prüfen. Vom unklaren Ziel zum Objective mit klarem Zielzustand, zu Key Results, die Wirkung messen statt Aktivitäten zu zählen, und zu Maßnahmen, die sauber darunter stehen |
 
-Stand 0.1.0: Bauen und Prüfen sind fertig. Das Quartalsreview folgt.
+Stand 0.2.0: Bauen, Prüfen und Quartalsreview sind fertig, dazu der Szenen-Grill für die Frage „Was wird anders sein?“.
 
 ## OKR-Sparringspartner
 
